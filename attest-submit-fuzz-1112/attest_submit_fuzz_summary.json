@@ -1,0 +1,220 @@
+{
+  "endpoint": "https://rustchain.org/attest/submit",
+  "miner_id": "github-qiann0512-gif-fuzz-1112",
+  "run_utc": "2026-06-07T20:02:16.125584+00:00",
+  "cases_attempted": 263,
+  "delay_seconds": 0.25,
+  "status_counts": {
+    "400": 239,
+    "409": 12,
+    "500": 12
+  },
+  "category_counts": {
+    "missing_fields": {
+      "400": 14,
+      "409": 2
+    },
+    "wrong_types": {
+      "400": 154,
+      "409": 10,
+      "500": 12
+    },
+    "oversized": {
+      "400": 15
+    },
+    "injection": {
+      "400": 50
+    },
+    "non_json": {
+      "400": 2
+    },
+    "non_object_json": {
+      "400": 4
+    }
+  },
+  "server_error_count": 12,
+  "server_error_cases": [
+    {
+      "index": 106,
+      "category": "wrong_types",
+      "name": "signature=bool",
+      "status": 500,
+      "elapsed_ms": 243.0,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 109,
+      "category": "wrong_types",
+      "name": "signature=int",
+      "status": 500,
+      "elapsed_ms": 244.9,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 110,
+      "category": "wrong_types",
+      "name": "signature=int",
+      "status": 500,
+      "elapsed_ms": 243.0,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 111,
+      "category": "wrong_types",
+      "name": "signature=float",
+      "status": 500,
+      "elapsed_ms": 243.4,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 113,
+      "category": "wrong_types",
+      "name": "signature=list",
+      "status": 500,
+      "elapsed_ms": 243.5,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 115,
+      "category": "wrong_types",
+      "name": "signature=dict",
+      "status": 500,
+      "elapsed_ms": 243.2,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 117,
+      "category": "wrong_types",
+      "name": "public_key=bool",
+      "status": 500,
+      "elapsed_ms": 242.9,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 120,
+      "category": "wrong_types",
+      "name": "public_key=int",
+      "status": 500,
+      "elapsed_ms": 243.2,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 121,
+      "category": "wrong_types",
+      "name": "public_key=int",
+      "status": 500,
+      "elapsed_ms": 243.0,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 122,
+      "category": "wrong_types",
+      "name": "public_key=float",
+      "status": 500,
+      "elapsed_ms": 243.1,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 124,
+      "category": "wrong_types",
+      "name": "public_key=list",
+      "status": 500,
+      "elapsed_ms": 243.7,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    },
+    {
+      "index": 126,
+      "category": "wrong_types",
+      "name": "public_key=dict",
+      "status": 500,
+      "elapsed_ms": 243.6,
+      "body_json": {
+        "code": "INTERNAL_ERROR",
+        "error": "internal_error",
+        "message": "Attestation submission failed due to an internal error",
+        "ok": false
+      },
+      "body_preview": "{\"code\":\"INTERNAL_ERROR\",\"error\":\"internal_error\",\"message\":\"Attestation submission failed due to an internal error\",\"ok\":false}\n"
+    }
+  ],
+  "scope": [
+    "missing fields",
+    "wrong types",
+    "oversized inputs",
+    "injection-style strings",
+    "non-JSON bodies",
+    "non-object JSON roots"
+  ],
+  "non_goals": [
+    "no valid mining attempt",
+    "no filesystem access attempt",
+    "no auth bypass attempt",
+    "no high-volume traffic"
+  ]
+}
