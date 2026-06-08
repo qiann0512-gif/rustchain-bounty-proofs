@@ -1,0 +1,228 @@
+{
+  "snapshot_utc": "2026-06-08T00:44:18.621557+00:00",
+  "source": {
+    "miners": "https://rustchain.org/api/miners?limit=1000",
+    "balances": "https://rustchain.org/wallet/balance?miner_id=<miner_id>"
+  },
+  "api_probes": [
+    {
+      "url": "https://rustchain.org/api/miners?limit=1000",
+      "status": 200,
+      "content_type": "application/json",
+      "preview": "{\"miners\":[{\"antiquity_multiplier\":2.0,\"device_arch\":\"POWER8\",\"device_family\":\"PowerPC\",\"entropy_score\":0.0,\"first_attest\":1774820803,\"hardware_type\":\"PowerPC (Vintage)\",\"last_attest\":1780879421,\"miner\":\"power8-s824-sophia\"},{\"antiquity_multiplier\":1.05,\"device_arch\":\"broadwell\",\"device_family\":\"x86"
+    },
+    {
+      "url": "https://rustchain.org/api/stats",
+      "status": 404,
+      "content_type": "text/html",
+      "preview": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "url": "https://rustchain.org/epoch",
+      "status": 200,
+      "content_type": "application/json",
+      "preview": "{\"blocks_per_epoch\":144,\"enrolled_miners\":23,\"epoch\":187,\"epoch_pot\":1.5,\"slot\":26954,\"total_supply_rtc\":8388608}\n"
+    },
+    {
+      "url": "https://rustchain.org/api/balances",
+      "status": 404,
+      "content_type": "text/html",
+      "preview": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "url": "https://rustchain.org/api/wallets",
+      "status": 404,
+      "content_type": "text/html",
+      "preview": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "url": "https://rustchain.org/api/holders",
+      "status": 404,
+      "content_type": "text/html",
+      "preview": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "url": "https://rustchain.org/wallet/rich-list",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "preview": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n"
+    },
+    {
+      "url": "https://rustchain.org/wallet/top",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "preview": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n"
+    }
+  ],
+  "active_visible_wallets": 20,
+  "active_visible_nonzero_wallets": 19,
+  "active_visible_total_rtc": 1361.516124,
+  "gini_active_visible": 0.795485,
+  "founder_filter_hints": [
+    "sophia",
+    "scott",
+    "elyan",
+    "founder"
+  ],
+  "non_founder_visible_wallets": 16,
+  "non_founder_visible_nonzero_wallets": 15,
+  "non_founder_visible_total_rtc": 480.553067,
+  "gini_non_founder_visible": 0.826488,
+  "top_10_non_founder": [
+    {
+      "miner_id": "RTC5800896ed658aa511D029361b6d7388ddb29248B",
+      "balance_rtc": 230.127043,
+      "balance_i64": 230127043,
+      "device_family": "Apple Silicon",
+      "device_arch": "M2",
+      "hardware_type": "Apple Silicon (Modern)",
+      "antiquity_multiplier": 1.2,
+      "last_attest": 1780879161,
+      "founder_like": false,
+      "balance_status": 200
+    },
+    {
+      "miner_id": "RTC1c5093d221006a8c83132b808b86739cb26e809e",
+      "balance_rtc": 175.750972,
+      "balance_i64": 175750972,
+      "device_family": "Windows",
+      "device_arch": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+      "hardware_type": "Unknown/Other",
+      "antiquity_multiplier": 0.8,
+      "last_attest": 1780879378,
+      "founder_like": false,
+      "balance_status": 200
+    },
+    {
+      "miner_id": "RTC1410e82d545ce0b3ffd21ca83e2465a8f2c3a64e",
+      "balance_rtc": 30.735598,
+      "balance_i64": 30735598,
+      "device_family": "Apple Silicon",
+      "device_arch": "M2",
+      "hardware_type": "Apple Silicon (Modern)",
+      "antiquity_multiplier": 1.2,
+      "last_attest": 1780878862,
+      "founder_like": false,
+      "balance_status": 200
+    },
+    {
+      "miner_id": "RTC219810c1e939b0f1a8887a5528949da0e5c97b78",
+      "balance_rtc": 18.331444,
+      "balance_i64": 18331444,
+      "device_family": "Apple Silicon",
+      "device_arch": "default",
+      "hardware_type": "Apple Silicon (Modern)",
+      "antiquity_multiplier": 1.2,
+      "last_attest": 1780879192,
+      "founder_like": false,
+      "balance_status": 200
+    },
+    {
+      "miner_id": "bb",
+      "balance_rtc": 10.0,
+      "balance_i64": 10000000,
+      "device_family": "Windows",
+      "device_arch": "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+      "hardware_type": "Unknown/Other",
+      "antiquity_multiplier": 0.8,
+      "last_attest": 1780879154,
+      "founder_like": false,
+      "balance_status": 200
+    },
+    {
+      "miner_id": "trawolta",
+      "balance_rtc": 10.0,
+      "balance_i64": 10000000,
+      "device_family": "Windows",
+      "device_arch": "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+      "hardware_type": "Unknown/Other",
+      "antiquity_multiplier": 0.8,
+      "last_attest": 1780879068,
+      "founder_like": false,
+      "balance_status": 200
+    },
+    {
+      "miner_id": "claw-qinlingrongdeMacBook-Pro-48097",
+      "balance_rtc": 1.955865,
+      "balance_i64": 1955865,
+      "device_family": "Apple Silicon",
+      "device_arch": "default",
+      "hardware_type": "Apple Silicon (Modern)",
+      "antiquity_multiplier": 1.2,
+      "last_attest": 1780879261,
+      "founder_like": false,
+      "balance_status": 200
+    },
+    {
+      "miner_id": "claw-wenkangdemini-29887",
+      "balance_rtc": 0.846363,
+      "balance_i64": 846363,
+      "device_family": "Apple Silicon",
+      "device_arch": "default",
+      "hardware_type": "Apple Silicon (Modern)",
+      "antiquity_multiplier": 1.2,
+      "last_attest": 1780879157,
+      "founder_like": false,
+      "balance_status": 200
+    },
+    {
+      "miner_id": "hektorhq",
+      "balance_rtc": 0.836888,
+      "balance_i64": 836888,
+      "device_family": "Apple Silicon",
+      "device_arch": "M4",
+      "hardware_type": "Apple Silicon (Modern)",
+      "antiquity_multiplier": 1.05,
+      "last_attest": 1780878952,
+      "founder_like": false,
+      "balance_status": 200
+    },
+    {
+      "miner_id": "still_worthy",
+      "balance_rtc": 0.751359,
+      "balance_i64": 751359,
+      "device_family": "x86",
+      "device_arch": "modern",
+      "hardware_type": "x86-64 (Modern)",
+      "antiquity_multiplier": 0.8,
+      "last_attest": 1780878863,
+      "founder_like": false,
+      "balance_status": 200
+    }
+  ],
+  "bucket_distribution": [
+    {
+      "label": "0",
+      "wallets": 1,
+      "rtc": 0.0
+    },
+    {
+      "label": ">0-1",
+      "wallets": 9,
+      "rtc": 4.403504
+    },
+    {
+      "label": ">1-10",
+      "wallets": 3,
+      "rtc": 21.955865
+    },
+    {
+      "label": ">10-100",
+      "wallets": 3,
+      "rtc": 139.762863
+    },
+    {
+      "label": ">100",
+      "wallets": 4,
+      "rtc": 1195.393892
+    }
+  ],
+  "concentration": {
+    "top_1_share_all_visible": 0.383463,
+    "top_5_share_all_visible": 0.944601,
+    "top_10_share_all_visible": 0.996766,
+    "top_1_share_non_founder": 0.47888,
+    "top_5_share_non_founder": 0.967521,
+    "top_10_share_non_founder": 0.997466
+  }
+}

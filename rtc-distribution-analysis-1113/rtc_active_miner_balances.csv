@@ -1,0 +1,21 @@
+miner_id,balance_rtc,balance_i64,device_family,device_arch,hardware_type,antiquity_multiplier,last_attest,founder_like,balance_status
+modern-sophia-Pow-9862e3be,522.091191,522091191,x86,broadwell,x86-64 (Modern),1.05,1780879414,True,200
+victus-x86-scott,267.424686,267424686,x86,modern,x86-64 (Modern),0.8,1780879317,True,200
+RTC5800896ed658aa511D029361b6d7388ddb29248B,230.127043,230127043,Apple Silicon,M2,Apple Silicon (Modern),1.2,1780879161,False,200
+RTC1c5093d221006a8c83132b808b86739cb26e809e,175.750972,175750972,Windows,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",Unknown/Other,0.8,1780879378,False,200
+power8-s824-sophia,90.695821,90695821,PowerPC,POWER8,PowerPC (Vintage),2.0,1780879421,True,200
+RTC1410e82d545ce0b3ffd21ca83e2465a8f2c3a64e,30.735598,30735598,Apple Silicon,M2,Apple Silicon (Modern),1.2,1780878862,False,200
+RTC219810c1e939b0f1a8887a5528949da0e5c97b78,18.331444,18331444,Apple Silicon,default,Apple Silicon (Modern),1.2,1780879192,False,200
+bb,10.0,10000000,Windows,"Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",Unknown/Other,0.8,1780879154,False,200
+trawolta,10.0,10000000,Windows,"Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",Unknown/Other,0.8,1780879068,False,200
+claw-qinlingrongdeMacBook-Pro-48097,1.955865,1955865,Apple Silicon,default,Apple Silicon (Modern),1.2,1780879261,False,200
+claw-wenkangdemini-29887,0.846363,846363,Apple Silicon,default,Apple Silicon (Modern),1.2,1780879157,False,200
+hektorhq,0.836888,836888,Apple Silicon,M4,Apple Silicon (Modern),1.05,1780878952,False,200
+modern-sophiacore-3a168058,0.751359,751359,x86,modern,x86-64 (Modern),0.8,1780879147,True,200
+still_worthy,0.751359,751359,x86,modern,x86-64 (Modern),0.8,1780878863,False,200
+hectorhq,0.653672,653672,Apple Silicon,M4,Apple Silicon (Modern),1.05,1780878979,False,200
+RTC6c4d1434500f81cabb5ce1edf3a16373f3d9299b,0.167896,167896,x86_64,modern,x86-64 (Modern),0.8,1780879140,False,200
+RTC9bfd4bdee47a17a0d0160a865ae905696f1b9920,0.167896,167896,x86,modern,x86-64 (Modern),0.8,1780878877,False,200
+wallet,0.146443,146443,Apple Silicon,M4,Apple Silicon (Modern),1.05,1780879058,False,200
+nikos1005-rustchain,0.081628,81628,Apple Silicon,M1,Apple Silicon (Modern),1.2,1780879021,False,200
+default,0.0,0,ARM,aarch64,Unknown/Other,0.0005,1780879124,False,200
